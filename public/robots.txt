@@ -3,4 +3,6 @@ Allow: /
 Disallow: /admin
 Disallow: /api
 
-Sitemap: https://etomidatesite.com/sitemap.xml
+Sitemap: https://etomidatehub.com/sitemap.xml
+Sitemap: https://etomidatehub.com/sitemap-pages.xml
+Sitemap: https://etomidatehub.com/sitemap-products.xml
