@@ -1,9 +1,9 @@
-import Link from "next/link";
+import { notFound } from "next/navigation";
 import dbConnect from "@/lib/mongodb";
 import Product from "@/models/Product";
 import ProductDetailClient from "./ProductDetailClient";
 
-const BASE_URL = "https://etomidatehub.com";
+const BASE_URL = "https://www.etomidatehub.com";
 
 async function getProduct(slug) {
   try {
@@ -24,6 +24,7 @@ export async function generateMetadata({ params }) {
     return {
       title: "Product Not Found | Etomidatehub.com",
       description: "The product you are looking for could not be found.",
+      robots: { index: false, follow: false },
     };
   }
 
@@ -67,16 +68,7 @@ export default async function ProductPage({ params }) {
   const { slug } = await params;
   const product = await getProduct(slug);
 
-  if (!product) {
-    return (
-      <div className="max-w-7xl mx-auto px-4 py-24 text-center">
-        <h1 className="text-2xl font-bold text-gray-900 mb-4">Product Not Found</h1>
-        <Link href="/shop" className="text-[#00246B] hover:underline">
-          Back to Shop
-        </Link>
-      </div>
-    );
-  }
+  if (!product) notFound();
 
   return <ProductDetailClient product={product} />;
 }

@@ -28,10 +28,10 @@ export const metadata = {
     title: "About Etomidatehub — 7 Years of Quality & Trust",
     description:
       "GMP-certified lab sourcing, ≥99.8% purity, COA with every order. Learn why researchers worldwide trust Etomidatehub.com.",
-    url: "https://etomidatehub.com/about",
+    url: "https://www.etomidatehub.com/about",
   },
   alternates: {
-    canonical: "https://etomidatehub.com/about",
+    canonical: "https://www.etomidatehub.com/about",
   },
 };
 

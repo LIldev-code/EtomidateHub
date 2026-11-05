@@ -69,10 +69,10 @@ export const metadata = {
     title: "Shop Etomidate Products — Powder, K-Pods Vape & Liquid",
     description:
       "Etomidatehub.com — Buy etomidate powder, K-Pods vape cartridges & liquid solutions. Lab-tested ≥99.8% purity, COA included. Discreet worldwide shipping.",
-    url: "https://etomidatehub.com/shop",
+    url: "https://www.etomidatehub.com/shop",
   },
   alternates: {
-    canonical: "https://etomidatehub.com/shop",
+    canonical: "https://www.etomidatehub.com/shop",
   },
 };
 

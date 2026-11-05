@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://etomidatehub.com"),
+  metadataBase: new URL("https://www.etomidatehub.com"),
   title: {
     default: "Etomidatehub — Etomidate, Etomidatestore, Premium Powder, K-Pods Vape & Liquid | Etomidatehub.com",
     template: "%s | Etomidatehub.com",
@@ -133,7 +133,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://etomidatehub.com",
+    url: "https://www.etomidatehub.com",
     siteName: "Etomidatehub.com",
     title: "Etomidatehub — Premium Powder, K-Pods Vape & Liquid",
     description:
@@ -157,7 +157,7 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: "https://etomidatehub.com",
+    canonical: "https://www.etomidatehub.com",
   },
   icons: {
     icon: "/favicon.svg",

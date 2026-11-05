@@ -94,11 +94,11 @@ export default function HomeClient({ products, siteSettings = {} }) {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Etomidatehub.com",
-    url: "https://etomidatehub.com",
+    url: "https://www.etomidatehub.com",
     description: "Research product information, available quantities, and direct Telegram ordering.",
     potentialAction: {
       "@type": "SearchAction",
-      target: "https://etomidatehub.com/shop?q={search_term_string}",
+      target: "https://www.etomidatehub.com/shop?q={search_term_string}",
       "query-input": "required name=search_term_string",
     },
   };

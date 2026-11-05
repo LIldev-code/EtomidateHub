@@ -22,7 +22,7 @@ export const metadata = {
     title: "COA & HPLC Documentation — Laboratory Verification",
     description:
       "HPLC purity analysis, Certificate of Analysis documentation, and identity confirmation for every batch. Learn how our laboratory verification works.",
-    url: "https://etomidatehub.com/lab-verification",
+    url: "https://www.etomidatehub.com/lab-verification",
     siteName: "Etomidatehub.com",
     type: "article",
   },
@@ -33,7 +33,7 @@ export const metadata = {
       "HPLC purity analysis, COA documentation, and identity confirmation for every batch.",
   },
   alternates: {
-    canonical: "https://etomidatehub.com/lab-verification",
+    canonical: "https://www.etomidatehub.com/lab-verification",
   },
   robots: {
     index: true,

@@ -85,11 +85,11 @@ export default function LabVerificationClient() {
     headline: "COA & HPLC Documentation — Laboratory Verification",
     description:
       "How every batch is verified: HPLC purity analysis, Certificate of Analysis documentation, GC-MS and NMR identity confirmation.",
-    url: "https://etomidatehub.com/lab-verification",
+    url: "https://www.etomidatehub.com/lab-verification",
     publisher: {
       "@type": "Organization",
       name: "Etomidatehub.com",
-      url: "https://etomidatehub.com",
+      url: "https://www.etomidatehub.com",
     },
   };
 

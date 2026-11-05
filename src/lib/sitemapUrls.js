@@ -1,7 +1,7 @@
 import dbConnect from "@/lib/mongodb";
 import Product from "@/models/Product";
 
-export const BASE_URL = "https://etomidatehub.com";
+export const BASE_URL = "https://www.etomidatehub.com";
 
 export function getStaticUrls() {
   const now = new Date();
