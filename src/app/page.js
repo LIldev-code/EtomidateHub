@@ -5,10 +5,11 @@ import HomeClient from "@/components/HomeClient";
 
 export const dynamic = "force-dynamic";
 
+const description = "Learn about Etomidate Hub and find the site's information on lab verification.";
+
 export const metadata = {
   title: "Etomidatehub — Etomidate, Etomidatestore, Premium Powder, K-Pods Vape & Liquid",
-  description:
-    "Etomidatehub.com — Etomidate, Etomidatestore, Premium etomidate powder, K-Pods vape cartridges & liquid solutions. Lab-tested ≥99.8% purity. COA certified, fast discreet worldwide shipping within 24h.",
+  description,
   keywords: [
     // Buying intent — general
     "buy etomidate online",
@@ -81,8 +82,7 @@ export const metadata = {
   ],
   openGraph: {
     title: "Etomidatehub — Etomidate, Etomidatestore, Premium Powder, Vape & Liquid",
-    description:
-      "Etomidatehub.com — Premium etomidate powder, K-Pods vape cartridges & liquid. ≥99.8% purity, lab-tested with COA. Fast discreet shipping worldwide.",
+    description,
     url: "https://www.etomidatehub.com",
     siteName: "Etomidatehub.com",
     type: "website",
@@ -90,8 +90,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Etomidatehub — Premium Powder, Vape & Liquid",
-    description:
-      "Etomidatehub.com — Premium etomidate powder, K-Pods vape & liquid. ≥99.8% purity, lab-tested, COA included. Ships worldwide within 24h.",
+    description,
   },
   alternates: {
     canonical: "https://www.etomidatehub.com",
